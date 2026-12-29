@@ -1,10 +1,15 @@
 function ProductCard({ product }) {
   return (
-    <div className="card">
+    <article className="card">
       <h3>{product.name}</h3>
-      <p>{product.description}</p>
-      <p>Prix : {product.price} DH</p>
-    </div>
+      <p>
+        <strong>Description :</strong> {product.description}
+      </p>
+      <p>
+        <strong>Prix :</strong> {product.price} DH
+      </p>
+      <button>Voir le produit</button>
+    </article>
   );
 }
 export default ProductCard;
