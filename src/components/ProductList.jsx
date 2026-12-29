@@ -1,7 +1,5 @@
 import ProductCard from "./ProductCard";
-
 function ProductList() {
-
   const products = [
     {
       id: 1,
@@ -24,10 +22,10 @@ function ProductList() {
   ];
   return (
     <section id="products">
-      <h2>Nos Produits</h2>
+      <h2>Nos Produits ({products.length})</h2>
 
       <div className="products">
-        {products.map(product => (
+        {products.map((product) => (
           <ProductCard
             key={product.id}
             product={product}
